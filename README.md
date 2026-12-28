@@ -6,7 +6,8 @@
 ![Algorithms](https://img.shields.io/badge/Algorithms-1D9E75?style=for-the-badge)
 ![Complexity](https://img.shields.io/badge/Complexity-085041?style=for-the-badge)
 ![UAH](https://img.shields.io/badge/UAH-GII-085041?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Active-1D9E75?style=for-the-badge)
+[![CI](https://github.com/Danix29/algoritmia/actions/workflows/ci.yml/badge.svg)](https://github.com/Danix29/algoritmia/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 
 </div>
 
