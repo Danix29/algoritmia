@@ -42,10 +42,20 @@ Design, analysis and implementation of advanced algorithms. Theoretical complexi
 
 ---
 
+## PQC lab
+
+[`pqc_ntt_lab/`](./pqc_ntt_lab/) is a standalone module, outside the course practices: the NTT of FIPS 203 (ML-KEM) checked against O(n&sup2;) multiplication, and a toy Module-LWE scheme (**educational only**) that reproduces the 1,184 B public key and 1,088 B ciphertext of ML-KEM-768. Background: [pqc-notes, Note 03](https://github.com/Danix29/pqc-notes/blob/main/notes/03-lwe-and-module-lwe.md) &middot; measurements: [pq-tls-lab](https://github.com/Danix29/pq-tls-lab).
+
+---
+
 ## Project structure
 
 ```
 algoritmia/
+├── pqc_ntt_lab/
+│   ├── ntt.py                         # FIPS 203 NTT and schoolbook multiplication
+│   ├── mlwe_toy.py                    # Toy Module-LWE (educational only)
+│   └── test_ntt.py
 └── practica4-5-logistica/
     ├── README.md
     ├── Informe_Practica_AyC.pdf
