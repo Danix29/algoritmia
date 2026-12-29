@@ -18,3 +18,5 @@ jobs:
         run: python3 practica4-5-logistica/src/tests/test_dp.py
       - name: Run Backtracking / Floyd-Warshall unit tests
         run: python3 practica4-5-logistica/src/tests/test_backtracking.py
+      - name: Run PQC NTT lab tests
+        run: python3 pqc_ntt_lab/test_ntt.py
